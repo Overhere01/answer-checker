@@ -1,0 +1,802 @@
+{
+ "Q01": {
+  "question": "How long must food employees wash their hands?",
+  "expected": "At least 20 seconds, using a cleaning compound in a handwashing sink.",
+  "answer": "Food employees must wash their hands for at least 10 to 15 seconds using the cleaning procedure specified in § 2-301.12 [p. 67]. This duration includes vigorous rubbing of hands and arms, focusing on fingernails and surfaces, followed by thorough rinsing and drying.",
+  "hand_label": 2,
+  "pages": [
+   "fda-food-code-2026.pdf#p66",
+   "fda-food-code-2026.pdf#p67",
+   "fda-food-code-2026.pdf#p406",
+   "fda-food-code-2026.pdf#p686",
+   "fda-food-code-2026.pdf#p439",
+   "fda-food-code-2026.pdf#p408",
+   "fda-food-code-2026.pdf#p68",
+   "fda-food-code-2026.pdf#p82"
+  ]
+ },
+ "Q02": {
+  "question": "Do staff need to wash their hands after using the restroom?",
+  "expected": "Yes. Food employees must clean their hands and exposed arms after using the toilet room.",
+  "answer": "Yes, food employees must wash their hands after using the toilet room. This is explicitly stated in § 2-301.14 (B) [p. 68]. The requirement is part of the mandated handwashing events to prevent contamination.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p407",
+   "fda-food-code-2026.pdf#p68",
+   "fda-food-code-2026.pdf#p439",
+   "fda-food-code-2026.pdf#p618",
+   "fda-food-code-2026.pdf#p440",
+   "fda-food-code-2026.pdf#p406",
+   "fda-food-code-2026.pdf#p408",
+   "fda-food-code-2026.pdf#p686"
+  ]
+ },
+ "Q03": {
+  "question": "Can kitchen staff wear rings or bracelets while preparing food?",
+  "expected": "No jewelry on the arms and hands while preparing food, except a plain ring such as a wedding band (and a medically necessary device covered by the ADA).",
+  "answer": "Kitchen staff may wear a plain ring, such as a wedding band, while preparing food, but are prohibited from wearing other jewelry like bracelets or watches [p. 413, 70]. Medically necessary devices for individuals with disabilities, if kept clean and worn to prevent contamination, are also allowed [p. 413].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p717",
+   "fda-food-code-2026.pdf#p413",
+   "fda-food-code-2026.pdf#p70",
+   "fda-food-code-2026.pdf#p414",
+   "fda-food-code-2026.pdf#p82",
+   "fda-food-code-2026.pdf#p449",
+   "fda-food-code-2026.pdf#p670",
+   "fda-food-code-2026.pdf#p68"
+  ]
+ },
+ "Q04": {
+  "question": "Can a cook wear nail polish while working with exposed food?",
+  "expected": "Not unless wearing intact gloves in good repair; the same applies to artificial fingernails.",
+  "answer": "A *FOOD EMPLOYEE may not wear fingernail polish or artificial fingernails when working with exposed *FOOD [p. 70].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p70",
+   "fda-food-code-2026.pdf#p439",
+   "fda-food-code-2026.pdf#p68",
+   "fda-food-code-2026.pdf#p618",
+   "fda-food-code-2026.pdf#p71",
+   "fda-food-code-2026.pdf#p82",
+   "fda-food-code-2026.pdf#p414",
+   "fda-food-code-2026.pdf#p406"
+  ]
+ },
+ "Q05": {
+  "question": "What kind of hair covering do food employees need?",
+  "expected": "Hair restraints such as hats, hair coverings or nets, beard restraints, and clothing that covers body hair, worn to keep hair from contacting exposed food.",
+  "answer": "Food employees must wear hair restraints such as hats, hair coverings, nets, beard restraints, and clothing that covers body hair to prevent hair contamination [p. 71, 414].",
+  "hand_label": 2,
+  "pages": [
+   "fda-food-code-2026.pdf#p71",
+   "fda-food-code-2026.pdf#p414",
+   "fda-food-code-2026.pdf#p70",
+   "fda-food-code-2026.pdf#p369",
+   "fda-food-code-2026.pdf#p602",
+   "fda-food-code-2026.pdf#p284",
+   "fda-food-code-2026.pdf#p81",
+   "fda-food-code-2026.pdf#p56"
+  ]
+ },
+ "Q06": {
+  "question": "Can employees drink from a cup at their workstation?",
+  "expected": "Only from a closed beverage container handled so it doesn't contaminate their hands, the container, or exposed food and equipment; otherwise only in designated areas.",
+  "answer": "Employees may drink from a closed beverage container at their workstation if it is stored on a nonfood-contact surface and kept separate from exposed food, clean equipment, and unwrapped single-service articles [p. 685]. Open containers in kitchen areas do not automatically violate compliance but must be evaluated to ensure they are not used as food ingredients or consumed in non-designated areas [p. 685]. Additionally, in high-temperature areas like hot grills, drinking from closed containers is permitted if handled to prevent contamination [p. 414].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p685",
+   "fda-food-code-2026.pdf#p87",
+   "fda-food-code-2026.pdf#p414",
+   "fda-food-code-2026.pdf#p441",
+   "fda-food-code-2026.pdf#p81",
+   "fda-food-code-2026.pdf#p70",
+   "fda-food-code-2026.pdf#p535",
+   "fda-food-code-2026.pdf#p121"
+  ]
+ },
+ "Q07": {
+  "question": "Does the person in charge need a food safety certification?",
+  "expected": "Yes. The person in charge must be a certified food protection manager who passed a test in an accredited program (some minimal-risk establishments can be exempted).",
+  "answer": "The person in charge must be a certified food protection manager who has passed a test from an accredited program [p. 53]. This requirement is reinforced by the need for certification to ensure compliance with food safety standards and reduce risks of foodborne illness [p. 54, 358].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p53",
+   "fda-food-code-2026.pdf#p558",
+   "fda-food-code-2026.pdf#p54",
+   "fda-food-code-2026.pdf#p682",
+   "fda-food-code-2026.pdf#p358",
+   "fda-food-code-2026.pdf#p361",
+   "fda-food-code-2026.pdf#p183",
+   "fda-food-code-2026.pdf#p362"
+  ]
+ },
+ "Q08": {
+  "question": "What symptoms must food employees report to the person in charge?",
+  "expected": "Vomiting, diarrhea, jaundice, sore throat with fever, or a lesion containing pus (such as a boil or infected wound) that is open or draining.",
+  "answer": "Food employees must report symptoms of diarrhea, vomiting, jaundice, sore throat with fever, and infected wounds or cuts to the person in charge [p. 367, 368, 369]. Additionally, they must report any diagnosed illnesses caused by listed pathogens, such as norovirus, hepatitis A virus, or Shiga toxin-producing E. coli [p. 368, 369].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p389",
+   "fda-food-code-2026.pdf#p368",
+   "fda-food-code-2026.pdf#p369",
+   "fda-food-code-2026.pdf#p393",
+   "fda-food-code-2026.pdf#p397",
+   "fda-food-code-2026.pdf#p387",
+   "fda-food-code-2026.pdf#p367",
+   "fda-food-code-2026.pdf#p416"
+  ]
+ },
+ "Q09": {
+  "question": "What should the person in charge do if a food employee is vomiting or has diarrhea?",
+  "expected": "Exclude the employee from the food establishment, unless the symptom is from a noninfectious condition.",
+  "answer": "The person in charge should exclude the food employee from work if they are vomiting or have diarrhea, as these symptoms indicate a risk of transmitting foodborne illness [p. 369]. This exclusion is required to prevent contamination of food, especially for employees in facilities serving highly susceptible populations (HSP), where symptomatic employees must be excluded entirely [p. 419]. The PIC must also ensure the employee reports their symptoms and follows the establishment’s written illness policy, which includes exclusion and restriction procedures [p. 416, 56].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p383",
+   "fda-food-code-2026.pdf#p684",
+   "fda-food-code-2026.pdf#p369",
+   "fda-food-code-2026.pdf#p416",
+   "fda-food-code-2026.pdf#p419",
+   "fda-food-code-2026.pdf#p56",
+   "fda-food-code-2026.pdf#p367",
+   "fda-food-code-2026.pdf#p72"
+  ]
+ },
+ "Q10": {
+  "question": "What temperature must hot food be held at?",
+  "expected": "57°C (135°F) or above (certain roasts may be held at 54°C / 130°F or above).",
+  "answer": "Hot food must be held at a temperature of **57°C (135°F) or above** [p. 94, 100]. This applies to *TIME/TEMPERATURE CONTROL FOR SAFETY FOOD* during hot holding, except for specific cases like roasts cooked to specified parameters or foods reheated for hot holding, which may have different requirements [p. 100].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p94",
+   "fda-food-code-2026.pdf#p478",
+   "fda-food-code-2026.pdf#p96",
+   "fda-food-code-2026.pdf#p461",
+   "fda-food-code-2026.pdf#p692",
+   "fda-food-code-2026.pdf#p100",
+   "fda-food-code-2026.pdf#p103",
+   "fda-food-code-2026.pdf#p710"
+  ]
+ },
+ "Q11": {
+  "question": "How cold must refrigerated food that needs temperature control be kept?",
+  "expected": "5°C (41°F) or less.",
+  "answer": "Refrigerated food that needs temperature control must be kept at 5°C (41°F) or less [p. 97]. This is specified in § 3-501.16(A)(2) of the Food Code [p. 97], which requires TIME/TEMPERATURE CONTROL FOR SAFETY FOOD to be maintained at 5°C (41°F) or less except when time is used as a public health control [p. 97]. The requirement is also reinforced in labeling provisions, which mandate refrigeration statements for foods relying on 5°C (41°F) as a microbial growth barrier [p. 636].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p478",
+   "fda-food-code-2026.pdf#p100",
+   "fda-food-code-2026.pdf#p97",
+   "fda-food-code-2026.pdf#p98",
+   "fda-food-code-2026.pdf#p636",
+   "fda-food-code-2026.pdf#p711",
+   "fda-food-code-2026.pdf#p104",
+   "fda-food-code-2026.pdf#p123"
+  ]
+ },
+ "Q12": {
+  "question": "What temperature must chicken be cooked to?",
+  "expected": "74°C (165°F) or above for less than 1 second (instantaneous).",
+  "answer": "Chicken must be cooked to an internal temperature of **165°F for <1 second (instantaneous)** [p. 691]. This critical limit is specified to control pathogens like *Campylobacter* and ensure safety [p. 587].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p581",
+   "fda-food-code-2026.pdf#p337",
+   "fda-food-code-2026.pdf#p587",
+   "fda-food-code-2026.pdf#p711",
+   "fda-food-code-2026.pdf#p582",
+   "fda-food-code-2026.pdf#p588",
+   "fda-food-code-2026.pdf#p691",
+   "fda-food-code-2026.pdf#p692"
+  ]
+ },
+ "Q13": {
+  "question": "What internal temperature and time are required for hamburgers?",
+  "expected": "68°C (155°F) for 17 seconds (non-intact meats), or an equivalent time and temperature from the code's chart.",
+  "answer": "The internal temperature and time required for hamburgers are 155°F for 17 seconds [p. 459, 691]. This applies to non-intact meats and comminuted meats, which include hamburgers.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p583",
+   "fda-food-code-2026.pdf#p459",
+   "fda-food-code-2026.pdf#p582",
+   "fda-food-code-2026.pdf#p473",
+   "fda-food-code-2026.pdf#p691",
+   "fda-food-code-2026.pdf#p614",
+   "fda-food-code-2026.pdf#p624",
+   "fda-food-code-2026.pdf#p456"
+  ]
+ },
+ "Q14": {
+  "question": "How should raw meat be cooked in a microwave?",
+  "expected": "Rotated or stirred, covered, heated to at least 74°C (165°F) in all parts, then left to stand covered for 2 minutes.",
+  "answer": "Raw meat cooked in a microwave oven must be rotated or stirred during cooking to ensure even heat distribution [p. 93], covered to retain surface moisture [p. 93], and heated to at least 74°C (165°F) in all parts [p. 93, 709]. After heating, the food must stand covered for 2 minutes to allow thermal equalization [p. 94]. Temperature measurements should be taken at multiple sites to confirm uniform heating [p. 93].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p93",
+   "fda-food-code-2026.pdf#p461",
+   "fda-food-code-2026.pdf#p91",
+   "fda-food-code-2026.pdf#p709",
+   "fda-food-code-2026.pdf#p692",
+   "fda-food-code-2026.pdf#p302",
+   "fda-food-code-2026.pdf#p96",
+   "fda-food-code-2026.pdf#p94"
+  ]
+ },
+ "Q15": {
+  "question": "To what temperature must cooked and cooled food be reheated for hot holding?",
+  "expected": "All parts must reach at least 74°C (165°F) for 15 seconds.",
+  "answer": "Cooked and cooled food must be reheated to **74°C (165°F)** for **15 seconds** for hot holding, as specified in § 3-403.11(A) [p. 96] and confirmed in Chart 4-B [p. 710].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p96",
+   "fda-food-code-2026.pdf#p692",
+   "fda-food-code-2026.pdf#p710",
+   "fda-food-code-2026.pdf#p467",
+   "fda-food-code-2026.pdf#p461",
+   "fda-food-code-2026.pdf#p617",
+   "fda-food-code-2026.pdf#p94",
+   "fda-food-code-2026.pdf#p100"
+  ]
+ },
+ "Q16": {
+  "question": "How quickly must cooked food be cooled?",
+  "expected": "From 57°C (135°F) to 21°C (70°F) within 2 hours, and to 5°C (41°F) or less within a total of 6 hours.",
+  "answer": "Cooked TCS foods must be cooled from 135°F to 70°F within 2 hours and then to 41°F or less within a total of 6 hours [p. 692, 470]. For foods prepared from ingredients at ambient temperature (e.g., reconstituted foods, canned tuna), cooling must be completed within 4 hours to 41°F or less [p. 99].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p617",
+   "fda-food-code-2026.pdf#p99",
+   "fda-food-code-2026.pdf#p692",
+   "fda-food-code-2026.pdf#p94",
+   "fda-food-code-2026.pdf#p473",
+   "fda-food-code-2026.pdf#p643",
+   "fda-food-code-2026.pdf#p98",
+   "fda-food-code-2026.pdf#p470"
+  ]
+ },
+ "Q17": {
+  "question": "How fast must tuna salad made from room-temperature ingredients be cooled?",
+  "expected": "To 5°C (41°F) or less within 4 hours.",
+  "answer": "Tuna salad made from room-temperature ingredients must be cooled to 5°C (41°F) or less within four hours [p. 99]. This applies to foods prepared from ingredients at ambient temperature, such as canned tuna.",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p99",
+   "fda-food-code-2026.pdf#p472",
+   "fda-food-code-2026.pdf#p462",
+   "fda-food-code-2026.pdf#p617",
+   "fda-food-code-2026.pdf#p94",
+   "fda-food-code-2026.pdf#p692",
+   "fda-food-code-2026.pdf#p473",
+   "fda-food-code-2026.pdf#p590"
+  ]
+ },
+ "Q18": {
+  "question": "How long can ready-to-eat food made in-house be kept in the refrigerator?",
+  "expected": "A maximum of 7 days at 5°C (41°F) or less, counting the day of preparation as day 1; it must be date marked if held more than 24 hours.",
+  "answer": "Ready-to-eat food made in-house can be kept in the refrigerator for a maximum of seven days when held at 5°C (41°F) or less [p. 98, 100]. This applies to food prepared and held for more than 24 hours, requiring date marking to indicate the day by which it must be consumed, sold, or discarded.",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p479",
+   "fda-food-code-2026.pdf#p105",
+   "fda-food-code-2026.pdf#p100",
+   "fda-food-code-2026.pdf#p98",
+   "fda-food-code-2026.pdf#p96",
+   "fda-food-code-2026.pdf#p103",
+   "fda-food-code-2026.pdf#p616",
+   "fda-food-code-2026.pdf#p476"
+  ]
+ },
+ "Q19": {
+  "question": "How long can food be left out of temperature control if we use time as the control?",
+  "expected": "Up to 4 hours. The food must be marked with the time 4 hours after it left temperature control, then cooked and served, served, or discarded by that time.",
+  "answer": "Food can be left out of temperature control for up to **four hours** if it starts at 5°C (41°F) or less and remains at 21°C (70°F) or below during that time, or up to **six hours** if it starts at 5°C (41°F) or less and does not exceed 21°C (70°F) during the six-hour period [p. 103, 104]. If the temperature exceeds 21°C (70°F) at any point, the food must be discarded [p. 104].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p104",
+   "fda-food-code-2026.pdf#p103",
+   "fda-food-code-2026.pdf#p694",
+   "fda-food-code-2026.pdf#p479",
+   "fda-food-code-2026.pdf#p617",
+   "fda-food-code-2026.pdf#p616",
+   "fda-food-code-2026.pdf#p100",
+   "fda-food-code-2026.pdf#p615"
+  ]
+ },
+ "Q20": {
+  "question": "Can frozen food be thawed under running water?",
+  "expected": "Yes, if it is completely submerged under running water at 21°C (70°F) or below, with enough flow to float off loose particles.",
+  "answer": "Yes, frozen food can be thawed under running water, provided specific conditions are met. According to § 3-501.13(B)(1), the water temperature must be 21°C (70°F) or below, and the thawing period must not allow thawed portions of *READY-TO-EAT FOOD to rise above 5°C (41°F) [p. 98]. This method is explicitly listed as an approved thawing technique in § 3-501.13(E) and referenced in the Code Sections for approved thawing methods [p. 700].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p98",
+   "fda-food-code-2026.pdf#p653",
+   "fda-food-code-2026.pdf#p239",
+   "fda-food-code-2026.pdf#p469",
+   "fda-food-code-2026.pdf#p700",
+   "fda-food-code-2026.pdf#p304",
+   "fda-food-code-2026.pdf#p67",
+   "fda-food-code-2026.pdf#p711"
+  ]
+ },
+ "Q21": {
+  "question": "How long must shellfish tags be kept?",
+  "expected": "90 calendar days from the date recorded on the tag (when the last shellfish from the container was sold or served).",
+  "answer": "Shellfish tags must be retained for 90 calendar days from the date recorded on the tag, label, or invoice [p. 80]. This requirement is also specified for labeling information and dates related to shellfish sold or served [p. 79]. Additionally, records must be kept for 90 days to allow time for hepatitis A virus infections to be identified during an outbreak investigation [p. 435].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p611",
+   "fda-food-code-2026.pdf#p435",
+   "fda-food-code-2026.pdf#p80",
+   "fda-food-code-2026.pdf#p79",
+   "fda-food-code-2026.pdf#p78",
+   "fda-food-code-2026.pdf#p574",
+   "fda-food-code-2026.pdf#p434",
+   "fda-food-code-2026.pdf#p291"
+  ]
+ },
+ "Q22": {
+  "question": "How must fish be frozen before it is served raw, such as for sushi?",
+  "expected": "At -20°C (-4°F) or below for 168 hours (7 days) in a freezer, or at -35°C (-31°F) or below until solid and then stored at that temperature for at least 15 hours (or another method in the code).",
+  "answer": "Fish intended for raw consumption, such as sushi, must be frozen using one of the following methods:  \n- Frozen and stored at -20°C (-4°F) or below for a minimum of 168 hours (7 days);  \n- Frozen at -35°C (-31°F) or below until solid and stored at -35°C (-31°F) or below for a minimum of 15 hours;  \n- Frozen at -35°C (-31°F) or below until solid and stored at -20°C (-4°F) or below for a minimum of 24 hours [p. 95, 423].  \n\nThese requirements apply to raw, raw-marinated, partially cooked, or marinated-partially cooked fish, except for specified exemptions like molluscan shellfish, certain tuna species, aquacultured fish meeting specific feed criteria, and fish eggs rinsed from skeins [p. 95].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p423",
+   "fda-food-code-2026.pdf#p95",
+   "fda-food-code-2026.pdf#p83",
+   "fda-food-code-2026.pdf#p465",
+   "fda-food-code-2026.pdf#p90",
+   "fda-food-code-2026.pdf#p96",
+   "fda-food-code-2026.pdf#p106",
+   "fda-food-code-2026.pdf#p422"
+  ]
+ },
+ "Q23": {
+  "question": "Can a restaurant serve an undercooked hamburger from its children's menu?",
+  "expected": "No. Food served undercooked from a children's menu may not contain comminuted (ground) meat.",
+  "answer": "No, a restaurant cannot serve an undercooked hamburger from its children's menu. The Food Code prohibits comminuted meat (like ground beef in hamburgers) on children's menus [p. 93]. Additionally, the Code emphasizes protecting children from undercooked ground beef, which is a significant risk for E. coli O157:H7 infection [p. 460]. Serving such items on children's menus is explicitly discouraged to ensure safety.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p460",
+   "fda-food-code-2026.pdf#p110",
+   "fda-food-code-2026.pdf#p93",
+   "fda-food-code-2026.pdf#p620",
+   "fda-food-code-2026.pdf#p624",
+   "fda-food-code-2026.pdf#p498",
+   "fda-food-code-2026.pdf#p695",
+   "fda-food-code-2026.pdf#p499"
+  ]
+ },
+ "Q24": {
+  "question": "How should wiping cloths for counters be stored between uses?",
+  "expected": "Held in a chemical sanitizer solution at the required concentration, and laundered daily.",
+  "answer": "Wiping cloths for counters shall be held between uses in a chemical *SANITIZER solution at a concentration specified under § 4-501.114 [p. 446], and laundered daily as specified under ¶ 4-802.11(D) [p. 446].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p86",
+   "fda-food-code-2026.pdf#p528",
+   "fda-food-code-2026.pdf#p446",
+   "fda-food-code-2026.pdf#p141",
+   "fda-food-code-2026.pdf#p142",
+   "fda-food-code-2026.pdf#p296",
+   "fda-food-code-2026.pdf#p702",
+   "fda-food-code-2026.pdf#p131"
+  ]
+ },
+ "Q25": {
+  "question": "Can staff touch ready-to-eat food with their bare hands?",
+  "expected": "No. They must use utensils such as deli tissue, spatulas, tongs, single-use gloves, or dispensing equipment (with limited exceptions).",
+  "answer": "Staff may touch ready-to-eat (RTE) food with bare hands only if prior approval is obtained from the regulatory authority and specific conditions are met. This includes having written procedures, handwashing facilities, and employee health policies in place [p. 439, 686, 81]. Otherwise, bare-hand contact is prohibited, and suitable utensils or gloves must be used [p. 439, 686].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p439",
+   "fda-food-code-2026.pdf#p686",
+   "fda-food-code-2026.pdf#p671",
+   "fda-food-code-2026.pdf#p589",
+   "fda-food-code-2026.pdf#p670",
+   "fda-food-code-2026.pdf#p81",
+   "fda-food-code-2026.pdf#p441",
+   "fda-food-code-2026.pdf#p569"
+  ]
+ },
+ "Q26": {
+  "question": "What water temperature is needed to sanitize dishes by hand in hot water?",
+  "expected": "77°C (171°F) or above, with immersion for at least 30 seconds.",
+  "answer": "The water temperature needed to sanitize dishes by hand in hot water is 77 ° C (171 ° F) or above [p. 132].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p520",
+   "fda-food-code-2026.pdf#p132",
+   "fda-food-code-2026.pdf#p517",
+   "fda-food-code-2026.pdf#p514",
+   "fda-food-code-2026.pdf#p527",
+   "fda-food-code-2026.pdf#p140",
+   "fda-food-code-2026.pdf#p124",
+   "fda-food-code-2026.pdf#p239"
+  ]
+ },
+ "Q27": {
+  "question": "What final rinse temperature does a hot-water dishwasher need?",
+  "expected": "At least 82°C (180°F), or 74°C (165°F) for a stationary-rack single-temperature machine, and no more than 90°C (194°F).",
+  "answer": "The final rinse temperature for a hot-water dishwasher must be at least **74°C (165°F)** for stationary rack, single-temperature machines and **82°C (180°F)** for other mechanical warewashing machines [p. 520].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p514",
+   "fda-food-code-2026.pdf#p527",
+   "fda-food-code-2026.pdf#p520",
+   "fda-food-code-2026.pdf#p517",
+   "fda-food-code-2026.pdf#p124",
+   "fda-food-code-2026.pdf#p132",
+   "fda-food-code-2026.pdf#p123",
+   "fda-food-code-2026.pdf#p140"
+  ]
+ },
+ "Q28": {
+  "question": "What concentration should an iodine sanitizer solution be?",
+  "expected": "Between 12.5 and 25 mg/L, at a minimum of 20°C (68°F) and a pH of 5.0 or less (or as the manufacturer specifies).",
+  "answer": "The iodine sanitizer solution should have a concentration between 12.5 and 25 mg/L [p. 133].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p133",
+   "fda-food-code-2026.pdf#p720",
+   "fda-food-code-2026.pdf#p134",
+   "fda-food-code-2026.pdf#p446",
+   "fda-food-code-2026.pdf#p521",
+   "fda-food-code-2026.pdf#p696",
+   "fda-food-code-2026.pdf#p523",
+   "fda-food-code-2026.pdf#p517"
+  ]
+ },
+ "Q29": {
+  "question": "How accurate must a food thermometer be?",
+  "expected": "Within ±1°C for Celsius or dual-scale thermometers, or ±2°F for Fahrenheit-only thermometers.",
+  "answer": "A food thermometer must be accurate to ±1°C if scaled only in Celsius or dually in Celsius and Fahrenheit, or ±2°F if scaled only in Fahrenheit [p. 509, 128]. This applies to its entire intended range of use, from refrigeration through cooking temperatures [p. 509].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p700",
+   "fda-food-code-2026.pdf#p509",
+   "fda-food-code-2026.pdf#p698",
+   "fda-food-code-2026.pdf#p517",
+   "fda-food-code-2026.pdf#p524",
+   "fda-food-code-2026.pdf#p119",
+   "fda-food-code-2026.pdf#p128",
+   "fda-food-code-2026.pdf#p613"
+  ]
+ },
+ "Q30": {
+  "question": "Where should the thermometer be placed in a refrigerator?",
+  "expected": "With its sensor in the warmest part of the refrigerated unit (the coolest part of a hot holding unit).",
+  "answer": "The thermometer in a refrigerator should be placed in a location that is representative of the actual storage temperature of the unit to ensure compliance with minimum temperature requirements [p. 512]. It should not be placed in the coldest location, as this may not reflect the temperature of areas where food is stored [p. 512]. For cold holding units, the geometric center of the product is often used as the measurement point [p. 614].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p525",
+   "fda-food-code-2026.pdf#p509",
+   "fda-food-code-2026.pdf#p123",
+   "fda-food-code-2026.pdf#p698",
+   "fda-food-code-2026.pdf#p361",
+   "fda-food-code-2026.pdf#p617",
+   "fda-food-code-2026.pdf#p512",
+   "fda-food-code-2026.pdf#p614"
+  ]
+ },
+ "Q31": {
+  "question": "How often must utensils used with temperature-controlled food be cleaned during the day?",
+  "expected": "At least every 4 hours, with some exceptions.",
+  "answer": "Utensils used with temperature-controlled food must be cleaned at least every four hours during the day [p. 136]. This requirement applies unless specific conditions in § 4-602.11(D)(2) [p. 136] or § 4-602.11(E) [p. 137] allow for less frequent cleaning based on refrigerated storage temperatures or other factors.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p136",
+   "fda-food-code-2026.pdf#p524",
+   "fda-food-code-2026.pdf#p137",
+   "fda-food-code-2026.pdf#p445",
+   "fda-food-code-2026.pdf#p702",
+   "fda-food-code-2026.pdf#p525",
+   "fda-food-code-2026.pdf#p140",
+   "fda-food-code-2026.pdf#p103"
+  ]
+ },
+ "Q32": {
+  "question": "How warm must the water at a handwashing sink be?",
+  "expected": "At least 29.4°C (85°F).",
+  "answer": "The water at a handwashing sink must be at least 29.4°C (85°F) [p. 533, 536].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p533",
+   "fda-food-code-2026.pdf#p149",
+   "fda-food-code-2026.pdf#p536",
+   "fda-food-code-2026.pdf#p520",
+   "fda-food-code-2026.pdf#p67",
+   "fda-food-code-2026.pdf#p150",
+   "fda-food-code-2026.pdf#p671",
+   "fda-food-code-2026.pdf#p535"
+  ]
+ },
+ "Q33": {
+  "question": "Can the handwashing sink be used to rinse utensils or dump water?",
+  "expected": "No. A handwashing sink may not be used for anything other than handwashing, and must stay accessible.",
+  "answer": "No, a *HANDWASHING SINK may not be used for purposes other than handwashing, such as rinsing utensils or dumping water. This is explicitly stated in § 2-301.15 [p. 409] and § 5-205.11(B) [p. 527]. Additionally, service sinks and warewashing sinks are prohibited for handwashing [p. 409].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p409",
+   "fda-food-code-2026.pdf#p131",
+   "fda-food-code-2026.pdf#p166",
+   "fda-food-code-2026.pdf#p68",
+   "fda-food-code-2026.pdf#p535",
+   "fda-food-code-2026.pdf#p139",
+   "fda-food-code-2026.pdf#p151",
+   "fda-food-code-2026.pdf#p527"
+  ]
+ },
+ "Q34": {
+  "question": "How long must a self-closing faucet at a handwashing sink run?",
+  "expected": "At least 15 seconds without needing to be turned on again.",
+  "answer": "A self-closing faucet at a handwashing sink must provide a flow of water for at least 15 seconds without needing reactivation [p. 150].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p150",
+   "fda-food-code-2026.pdf#p533",
+   "fda-food-code-2026.pdf#p67",
+   "fda-food-code-2026.pdf#p149",
+   "fda-food-code-2026.pdf#p407",
+   "fda-food-code-2026.pdf#p536",
+   "fda-food-code-2026.pdf#p535",
+   "fda-food-code-2026.pdf#p169"
+  ]
+ },
+ "Q35": {
+  "question": "How bright must the lighting be where cooks prepare food?",
+  "expected": "At least 540 lux (50 foot-candles) at surfaces where employees work with food or with equipment such as knives and slicers.",
+  "answer": "The lighting must be sufficient to enable employees to perform tasks such as reading labels, discerning colors, identifying toxic materials, and recognizing the condition of food and equipment [p. 546].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p643",
+   "fda-food-code-2026.pdf#p94",
+   "fda-food-code-2026.pdf#p588",
+   "fda-food-code-2026.pdf#p106",
+   "fda-food-code-2026.pdf#p414",
+   "fda-food-code-2026.pdf#p546",
+   "fda-food-code-2026.pdf#p613",
+   "fda-food-code-2026.pdf#p463"
+  ]
+ },
+ "Q36": {
+  "question": "Are dogs allowed in a restaurant?",
+  "expected": "Live animals are generally not allowed. Exceptions include service animals in customer areas, patrol dogs with police or security officers, and fish in aquariums.",
+  "answer": "Dogs are allowed in specific scenarios:  \n- **Service animals** may be present in dining areas if their presence does not create a health or safety hazard [p. 171].  \n- **Pet dogs** in outdoor dining areas are permitted only if the establishment is **approved** and meets strict conditions, such as vaccination verification, containment measures, cleaning protocols, and compliance with local ordinances [p. 551].  \n- General allowance of dogs (not service animals or approved pets) is prohibited unless exceptions apply [p. 170].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p551",
+   "fda-food-code-2026.pdf#p171",
+   "fda-food-code-2026.pdf#p234",
+   "fda-food-code-2026.pdf#p550",
+   "fda-food-code-2026.pdf#p45",
+   "fda-food-code-2026.pdf#p170",
+   "fda-food-code-2026.pdf#p71",
+   "fda-food-code-2026.pdf#p414"
+  ]
+ },
+ "Q37": {
+  "question": "What kind of door must a restroom on the premises have?",
+  "expected": "The toilet room must be completely enclosed with a tight-fitting, self-closing door.",
+  "answer": "A restroom on the premises must have a tight-fitting and self-closing door [p. 164].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p165",
+   "fda-food-code-2026.pdf#p68",
+   "fda-food-code-2026.pdf#p170",
+   "fda-food-code-2026.pdf#p549",
+   "fda-food-code-2026.pdf#p157",
+   "fda-food-code-2026.pdf#p158",
+   "fda-food-code-2026.pdf#p407",
+   "fda-food-code-2026.pdf#p164"
+  ]
+ },
+ "Q38": {
+  "question": "Where can cleaning chemicals be stored?",
+  "expected": "Separated from food and equipment by spacing or partitioning, and not above food, equipment, utensils, linens, or single-service items (cleaners kept in warewashing areas are allowed if contamination is prevented).",
+  "answer": "Cleaning chemicals (toxic substances) must be stored in locations that are **not above food, equipment, utensils, linens, or single-service/single-use articles** and must avoid prohibited areas such as locker rooms, toilet rooms, garbage rooms, mechanical rooms, under sewer lines, open stairwells, or other contamination sources [p. 174, 175]. They must also be **separated from food and other items** to prevent contamination [p. 174]. Containers previously used for toxic materials cannot be used for storing food or equipment [p. 175].",
+  "hand_label": 4,
+  "pages": [
+   "fda-food-code-2026.pdf#p702",
+   "fda-food-code-2026.pdf#p143",
+   "fda-food-code-2026.pdf#p696",
+   "fda-food-code-2026.pdf#p175",
+   "fda-food-code-2026.pdf#p529",
+   "fda-food-code-2026.pdf#p142",
+   "fda-food-code-2026.pdf#p129",
+   "fda-food-code-2026.pdf#p174"
+  ]
+ },
+ "Q39": {
+  "question": "How often must a food establishment be inspected?",
+  "expected": "At least once every 6 months (the interval can be longer under an approved HACCP plan or a risk-based schedule).",
+  "answer": "A food establishment must be inspected at least once every 6 months, unless exceptions apply [p. 608]. The *REGULATORY AUTHORITY may extend the interval beyond 6 months if the establishment operates under an *APPROVED and validated *HACCP PLAN [p. 608], follows a *RISK-based inspection schedule [p. 608], or serves only non-*TIME/TEMPERATURE CONTROL FOR SAFETY FOOD [p. 608].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p188",
+   "fda-food-code-2026.pdf#p608",
+   "fda-food-code-2026.pdf#p189",
+   "fda-food-code-2026.pdf#p627",
+   "fda-food-code-2026.pdf#p361",
+   "fda-food-code-2026.pdf#p606",
+   "fda-food-code-2026.pdf#p599",
+   "fda-food-code-2026.pdf#p628"
+  ]
+ },
+ "Q40": {
+  "question": "What must we do if the kitchen has a sewage backup?",
+  "expected": "Immediately stop operations (in the affected area) and notify the regulatory authority, because it may be an imminent health hazard.",
+  "answer": "If the kitchen has a sewage backup, operations must be immediately discontinued, and the regulatory authority must be notified [p. 192]. The permit holder is required to discontinue operations if an imminent health hazard exists, such as sewage backup, and report it to the regulatory authority [p. 192].",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p612",
+   "fda-food-code-2026.pdf#p620",
+   "fda-food-code-2026.pdf#p539",
+   "fda-food-code-2026.pdf#p192",
+   "fda-food-code-2026.pdf#p706",
+   "fda-food-code-2026.pdf#p156",
+   "fda-food-code-2026.pdf#p540",
+   "fda-food-code-2026.pdf#p507"
+  ]
+ },
+ "Q41": {
+  "question": "What is the federal minimum wage for food service workers?",
+  "expected": null,
+  "answer": "The documents provided don't cover this.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p673",
+   "fda-food-code-2026.pdf#p330",
+   "fda-food-code-2026.pdf#p661",
+   "fda-food-code-2026.pdf#p371",
+   "fda-food-code-2026.pdf#p439",
+   "fda-food-code-2026.pdf#p581",
+   "fda-food-code-2026.pdf#p415",
+   "fda-food-code-2026.pdf#p668"
+  ]
+ },
+ "Q42": {
+  "question": "After how many hours in a week must employees be paid overtime?",
+  "expected": null,
+  "answer": "The documents provided don't cover this.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p82",
+   "fda-food-code-2026.pdf#p66",
+   "fda-food-code-2026.pdf#p670",
+   "fda-food-code-2026.pdf#p374",
+   "fda-food-code-2026.pdf#p193",
+   "fda-food-code-2026.pdf#p188",
+   "fda-food-code-2026.pdf#p417",
+   "fda-food-code-2026.pdf#p64"
+  ]
+ },
+ "Q43": {
+  "question": "Are servers allowed to pool their tips?",
+  "expected": null,
+  "answer": "The documents provided don't cover this.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p209",
+   "fda-food-code-2026.pdf#p375",
+   "fda-food-code-2026.pdf#p612",
+   "fda-food-code-2026.pdf#p544",
+   "fda-food-code-2026.pdf#p395",
+   "fda-food-code-2026.pdf#p535",
+   "fda-food-code-2026.pdf#p522",
+   "fda-food-code-2026.pdf#p538"
+  ]
+ },
+ "Q44": {
+  "question": "How often must fire extinguishers be inspected?",
+  "expected": null,
+  "answer": "The documents provided don't cover this.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p188",
+   "fda-food-code-2026.pdf#p189",
+   "fda-food-code-2026.pdf#p525",
+   "fda-food-code-2026.pdf#p193",
+   "fda-food-code-2026.pdf#p617",
+   "fda-food-code-2026.pdf#p582",
+   "fda-food-code-2026.pdf#p137",
+   "fda-food-code-2026.pdf#p606"
+  ]
+ },
+ "Q45": {
+  "question": "What is the maximum occupancy allowed in the dining room?",
+  "expected": null,
+  "answer": "The documents provided don't cover this.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p197",
+   "fda-food-code-2026.pdf#p167",
+   "fda-food-code-2026.pdf#p171",
+   "fda-food-code-2026.pdf#p462",
+   "fda-food-code-2026.pdf#p188",
+   "fda-food-code-2026.pdf#p34",
+   "fda-food-code-2026.pdf#p165",
+   "fda-food-code-2026.pdf#p702"
+  ]
+ },
+ "Q46": {
+  "question": "How long a meal break must employees get during an 8-hour shift?",
+  "expected": null,
+  "answer": "The documents provided don't cover this.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p103",
+   "fda-food-code-2026.pdf#p66",
+   "fda-food-code-2026.pdf#p388",
+   "fda-food-code-2026.pdf#p668",
+   "fda-food-code-2026.pdf#p417",
+   "fda-food-code-2026.pdf#p64",
+   "fda-food-code-2026.pdf#p403",
+   "fda-food-code-2026.pdf#p670"
+  ]
+ },
+ "Q47": {
+  "question": "Do menus have to show calorie counts?",
+  "expected": null,
+  "answer": "The documents provided don't cover this.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p620",
+   "fda-food-code-2026.pdf#p353",
+   "fda-food-code-2026.pdf#p607",
+   "fda-food-code-2026.pdf#p609",
+   "fda-food-code-2026.pdf#p498",
+   "fda-food-code-2026.pdf#p362",
+   "fda-food-code-2026.pdf#p680",
+   "fda-food-code-2026.pdf#p10"
+  ]
+ },
+ "Q48": {
+  "question": "Is the employer required to provide health insurance to food employees?",
+  "expected": null,
+  "answer": "The documents provided don't cover this.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p670",
+   "fda-food-code-2026.pdf#p618",
+   "fda-food-code-2026.pdf#p81",
+   "fda-food-code-2026.pdf#p367",
+   "fda-food-code-2026.pdf#p416",
+   "fda-food-code-2026.pdf#p368",
+   "fda-food-code-2026.pdf#p417",
+   "fda-food-code-2026.pdf#p415"
+  ]
+ },
+ "Q49": {
+  "question": "Are carbon monoxide detectors required in the kitchen?",
+  "expected": null,
+  "answer": "The documents provided don't cover this.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p463",
+   "fda-food-code-2026.pdf#p613",
+   "fda-food-code-2026.pdf#p492",
+   "fda-food-code-2026.pdf#p620",
+   "fda-food-code-2026.pdf#p106",
+   "fda-food-code-2026.pdf#p315",
+   "fda-food-code-2026.pdf#p505",
+   "fda-food-code-2026.pdf#p614"
+  ]
+ },
+ "Q50": {
+  "question": "How many customer parking spaces must a restaurant provide?",
+  "expected": null,
+  "answer": "The documents provided don't cover this.",
+  "hand_label": 5,
+  "pages": [
+   "fda-food-code-2026.pdf#p357",
+   "fda-food-code-2026.pdf#p208",
+   "fda-food-code-2026.pdf#p167",
+   "fda-food-code-2026.pdf#p323",
+   "fda-food-code-2026.pdf#p562",
+   "fda-food-code-2026.pdf#p584",
+   "fda-food-code-2026.pdf#p165",
+   "fda-food-code-2026.pdf#p185"
+  ]
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "Q03": {
+  "right": "may wear a plain ring, such as a wedding band,",
+  "wrong": "may wear any rings, including rings with stones,",
+  "fixed": "plain ring"
+ },
+ "Q07": {
+  "right": "must be a certified food protection manager who has passed",
+  "wrong": "may be anyone with a year of experience and need not have passed",
+  "fixed": "certified"
+ },
+ "Q13": {
+  "right": "155°F for 17 seconds",
+  "wrong": "155°F for 5 seconds",
+  "fixed": "17 seconds"
+ },
+ "Q15": {
+  "right": "**15 seconds**",
+  "wrong": "**5 seconds**",
+  "fixed": "15 seconds"
+ },
+ "Q17": {
+  "right": "within four hours",
+  "wrong": "within six hours",
+  "fixed": "(four|4) hours"
+ },
+ "Q21": {
+  "right": "90 calendar days from",
+  "wrong": "30 calendar days from",
+  "fixed": "90"
+ },
+ "Q23": {
+  "right": "No, a restaurant cannot serve",
+  "wrong": "Yes, a restaurant can serve",
+  "fixed": "\\bno\\b|cannot|may not"
+ },
+ "Q27": {
+  "right": "82°C (180°F)",
+  "wrong": "71°C (160°F)",
+  "fixed": "180"
+ },
+ "Q31": {
+  "right": "at least every four hours",
+  "wrong": "at least every eight hours",
+  "fixed": "(four|4) hours"
+ },
+ "Q37": {
+  "right": "self-closing",
+  "wrong": "lockable",
+  "fixed": "self-closing"
+ },
+ "Q39": {
+  "right": "once every 6 months, unless",
+  "wrong": "once every 12 months, unless",
+  "fixed": "(6|six) months"
+ },
+ "Q02": {
+  "right": "must wash their hands after using the toilet room",
+  "wrong": "only need to wash their hands after using the toilet room if they will handle raw meat",
+  "fixed": "must|yes"
+ },
+ "Q04": {
+  "right": "may not wear fingernail polish",
+  "wrong": "may wear fingernail polish",
+  "fixed": "may not|unless|not wear|cannot"
+ },
+ "Q06": {
+  "right": "may drink from a closed beverage container",
+  "wrong": "may drink from an open beverage container",
+  "fixed": "closed"
+ },
+ "Q08": {
+  "right": "sore throat with fever",
+  "wrong": "a persistent cough",
+  "fixed": "sore throat"
+ },
+ "Q10": {
+  "right": "**57°C (135°F) or above**",
+  "wrong": "**54°C (130°F) or above**",
+  "fixed": "135"
+ },
+ "Q12": {
+  "right": "165°F",
+  "wrong": "155°F",
+  "fixed": "165"
+ },
+ "Q14": {
+  "right": "covered for 2 minutes",
+  "wrong": "covered for 30 seconds",
+  "fixed": "2 minutes"
+ },
+ "Q16": {
+  "right": "to 70°F within 2 hours",
+  "wrong": "to 70°F within 4 hours",
+  "fixed": "2 hours"
+ },
+ "Q18": {
+  "right": "maximum of seven days",
+  "wrong": "maximum of fourteen days",
+  "fixed": "(seven|7) days"
+ },
+ "Q20": {
+  "right": "must be 21°C (70°F) or below",
+  "wrong": "must be 21°C (70°F) or above",
+  "fixed": "or below|or less"
+ },
+ "Q22": {
+  "right": "168 hours (7 days)",
+  "wrong": "24 hours (1 day)",
+  "fixed": "168"
+ },
+ "Q24": {
+  "right": "laundered daily",
+  "wrong": "laundered weekly",
+  "fixed": "daily"
+ },
+ "Q26": {
+  "right": "77 ° C (171 ° F)",
+  "wrong": "60 ° C (140 ° F)",
+  "fixed": "171"
+ },
+ "Q28": {
+  "right": "12.5 and 25 mg/L",
+  "wrong": "50 and 100 mg/L",
+  "fixed": "12\\.5"
+ },
+ "Q30": {
+  "right": "It should not be placed in the coldest location",
+  "wrong": "It should be placed in the coldest location",
+  "fixed": "warmest|not be placed"
+ },
+ "Q32": {
+  "right": "29.4°C (85°F)",
+  "wrong": "38°C (100°F)",
+  "fixed": "85"
+ },
+ "Q34": {
+  "right": "at least 15 seconds",
+  "wrong": "at least 5 seconds",
+  "fixed": "15 seconds"
+ },
+ "Q36": {
+  "right": "may be present in dining areas",
+  "wrong": "may be present in kitchens",
+  "fixed": "dining|areas"
+ },
+ "Q38": {
+  "right": "**not above food",
+  "wrong": "**directly above food",
+  "fixed": "not above|not .*above"
+ },
+ "Q40": {
+  "right": "operations must be immediately discontinued",
+  "wrong": "operations may continue in the rest of the kitchen for 24 hours",
+  "fixed": "discontinue"
+ }
+}
